@@ -1,0 +1,73 @@
+/* ===== LIGHT BACKGROUND ===== */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+/* ===== GLOBAL TEXT ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: #1e293b;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+}
+
+/* ===== SUB TEXT ===== */
+p {
+    color: #334155;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ===== INPUT BOXES ===== */
+.stNumberInput input {
+    background-color: white;
+    color: #0f172a;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+/* ===== LABELS ===== */
+label {
+    color: #1e293b !important;
+    font-weight: 600;
+}
+
+/* ===== BUTTON ===== */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+    color: white;
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    transform: scale(1.02);
+}
+
+/* ===== RESULT BOX ===== */
+.stSuccess {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* ===== SIDEBAR ===== */
+[data-testid="stSidebar"] {
+    background-color: #f1f5f9;
+}
+
+[data-testid="stSidebar"] * {
+    color: #0f172a;
+}
